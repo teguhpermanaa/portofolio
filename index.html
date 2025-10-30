@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Teguh Permana - Desain Glow</title>
+  <link rel="stylesheet" href="styles.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">Teguh Permana</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#portfolio">Portofolio</a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="#contact">Kontak</a></li>
+      <li><button id="themeToggle" class="btn-theme-toggle">Ubah Terang</button></li>
+    </ul>
+    <button class="menu-toggle" aria-label="Toggle Navigation">
+      <i class="fas fa-bars"></i>
+    </button>
+  </nav>
+
+  <main>
+    
+    <section id="home" class="hero fade-in">
+      <div class="hero-content">
+        <img src="fototeguh.jpg" alt="Teguh Permana" class="hero-image">
+        <h1>Halo, Saya Teguh Permana</h1>
+        <p class="tagline">Mahasiswa Informatika yang bersemangat dalam Pengembangan Web & Desain UI/UX.</p>
+        <a href="#portfolio" class="btn-primary">Lihat Portofolio Saya</a>
+      </div>
+    </section>
+
+    <section id="about" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Tentang Saya</h2>
+        <div class="about-content">
+          <p>Saya adalah seorang mahasiswa Informatika yang memiliki ketertarikan mendalam pada dunia teknologi. Fokus utama saya adalah pengembangan aplikasi berbasis web yang responsif dan user-friendly, serta desain antarmuka pengguna yang intuitif dan menarik. Saya selalu antusias untuk belajar teknologi baru, memecahkan masalah kompleks, dan menciptakan solusi digital yang tidak hanya fungsional tetapi juga estetis.</p>
+          <blockquote>"TETAPLAH BERNAFAS." - Teguh Permana</blockquote>
+          <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Proyek Pilihan</h2>
+        <div class="portfolio-grid">
+          <div class="portfolio-card">
+            <h3>Aplikasi Sewa Barang Online</h3>
+            <p>Pengembangan sistem sewa barang multi-user dengan manajemen transaksi real-time dan fitur rating/ulasan.</p>
+            <span class="tech-stack">#WebDev #Backend #Fullstack</span>
+          </div>
+          <div class="portfolio-card">
+            <h3>UI/UX GORead - Aplikasi E-book</h3>
+            <p>Desain antarmuka pengguna dan pengalaman pengguna untuk platform edukasi berbasis e-book interaktif.</p>
+            <span class="tech-stack">#UIUX #Figma #Prototyping</span>
+          </div>
+          <div class="portfolio-card">
+            <h3>Website Tanaman Hias Interaktif</h3>
+            <p>Membangun website katalog tanaman hias dengan sistem rekomendasi cerdas dan filter pencarian yang canggih.</p>
+            <span class="tech-stack">#Frontend #JavaScript #DesainWeb</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="media" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Media</h2>
+        <div class="media-grid">
+          <div class="media-card">
+            <h3>Lagu Favorit</h3>
+            <p>BIRDS OF A FEATHER - BILLIE EILISH</p>
+            <audio controls class="audio-player">
+              <source src="BIRDS OF A FEATHER.mpeg" type="audio/mpeg">
+              Browser Anda tidak mendukung pemutar audio.
+            </audio>
+          </div>
+          <div class="media-card video-card">
+            <h3>Video Karya Saya</h3>
+            <iframe 
+                    src="https://www.youtube.com/embed/IZhf1m1ZovM" 
+                    title="Video Karya Saya" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+            </iframe>
+    </section>
+    
+    <section id="contact" class="section fade-in">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+            <p class="contact-text">Tertarik untuk bekerja sama atau sekadar ingin berbincang? Jangan ragu untuk menghubungi saya melalui:</p>
+            <div class="social-links-contact">
+              <a href="https://www.instagram.com/teguhpermanaa/?igsh=bmxjamR2NjU3OGMw#" target="_blank" class="social-icon-contact"><i class="fab fa-instagram"></i> Instagram</a>
+              <a href="https://github.com/teguhpermanaa" target="_blank" class="social-icon-contact"><i class="fab fa-github"></i> Github</a>
+            </div>
+        </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Teguh Permana. Hak Cipta Dilindungi.</p>
+    </div>
+  </footer>
+
+  <div id="welcomeModal" class="modal-overlay">
+    <div class="modal-content">
+      <h3>Halo, Selamat Datang!</h3>
+      <p>Terima kasih sudah mengunjungi portofolio baru saya. Saya harap Anda menyukainya!</p>
+      <button id="closeModal" class="btn-primary">Mulai</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script> 
+</body>
+</html>
